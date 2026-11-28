@@ -66,6 +66,32 @@
     "t": "New mode: Limited Rule",
     "b": "Three weekly stages for TIER 3 and story allies only (opens after you clear Chapter 1).\nNo reserves and no helpers.\n\n- Crystals for the first clear of each stage\n- A Swap Coin for clearing all three\n\nSwap Coins also upgrade the signature parts of 5-star allies (up to +3). The upgrade screen shows the trait's numbers now and after.\n\nEnter from \"Mode\" in the Lobby. Build the squad from the \"Limited Rule\" tab at the top of the Build screen."
    }
+  },
+  {
+   "id": "n_111parts",
+   "from": "2026-11-29",
+   "ver": "1.0.11",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n111_parts.jpg",
+   "t": "新しい部品12個と回路4つ",
+   "b": "新しい当たり方の部品を12個追加しました。\n\n・つらぬく：はさんだ向きの先の敵にも当たる（徹甲弾・パイルバンカー）\n・跳ねる：近くの別の敵へ跳ね返る（跳弾銃・連鎖ムチ）\n・あとで爆発：敵の番のはじめに爆発する（時限爆弾・クラスター弾）\n・味方を助ける：次の攻撃を強くする（号令ラッパ）、味方を直す（修理ドローン）など\n\n新しい回路も4つあります。組み合わせは、ひらめき帳のヒントから探してください。\n\n第1章の初めてのクリアでは、新しい当たり方の部品が「おすすめ」として必ず選べます。",
+   "en": {
+    "t": "12 new parts and 4 circuits",
+    "b": "12 new parts with new ways to hit.\n\n- Pierce: also hits enemies beyond the pincer line (AP Shell, Pile Bunker)\n- Bounce: ricochets to nearby enemies (Ricochet Gun, Chain Whip)\n- Delayed: explodes at the start of the enemy turn (Time Bomb, Cluster Shell)\n- Support: boost allies' next attack (Rally Bugle), heal allies (Repair Drone), and more\n\nThere are also 4 new circuits. Find the combinations from the hints in your Insight notebook.\n\nFirst clears in Chapter 1 now always offer a recommended part with a new way to hit."
+   }
+  },
+  {
+   "id": "n_111ext",
+   "from": "2026-11-29",
+   "ver": "1.0.11",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n111_ext.jpg",
+   "t": "新難度「エクストリーム」",
+   "b": "ハードを章の10か所すべて突破すると、その章に「エクストリーム」が開きます。\n\nハードよりずっと強い敵が相手です。敵の攻撃の間隔も短くなります。\n\n・初めての突破でクリスタル\n・章の10か所すべて突破で、クリスタルとキャラのレベルの上限アップ\n\n場所の一覧の上の「ふつう／ハード／エクストリーム」から選べます。\n\nあわせて、第3章から先の敵の体力を少し上げました（攻撃の強さは変えていません）。",
+   "en": {
+    "t": "New difficulty: Extreme",
+    "b": "Clear all 10 Hard stages of a chapter to unlock Extreme for that chapter.\n\nEnemies are far tougher than on Hard, and they attack more often.\n\n- Crystals for each first clear\n- Clear all 10 for crystals and a higher level cap\n\nChoose it from \"Normal / Hard / Extreme\" at the top of the stage list.\n\nAlso, enemies from Chapter 3 onward now have slightly more HP (attack unchanged)."
+   }
   }
  ],
  "gacha": {
