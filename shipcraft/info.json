@@ -1,4 +1,17 @@
 {
- "news": [],
+ "news": [
+  {
+   "id": "n_bug1129",
+   "from": "2026-11-29",
+   "to": "2026-12-13",
+   "pop": 1,
+   "t": "【不具合のお知らせ】海戦の途中で終了すると地図から動けなくなる件",
+   "b": "海の主との海戦の途中でアプリが終了すると、開き直した時に地図から動けなくなる不具合がありました。ご迷惑をおかけして申し訳ありません。\n\n直した版（1.0.4）を、いまAppleの審査に出しています。公開されたらアプリを更新してください。\n\n・すでに動けなくなっているデータも、更新後に開くと主との海戦から再開します。船・部品・金貨はそのまま残っています。\n・それまでの間は、海の主との海戦の途中でアプリを閉じないようご注意ください。",
+   "en": {
+    "t": "[Known issue] Stuck on the map after the app closes mid-battle",
+    "b": "If the app closed during a boss sea battle, you could get stuck on the map when reopening it. We are sorry for the trouble.\n\nA fix (version 1.0.4) is now in App Review. Please update the app once it is released.\n\n- Saves that are already stuck will resume from the boss battle after updating. Your ships, parts and gold are safe.\n- Until then, please avoid closing the app during a boss battle."
+   }
+  }
+ ],
  "gift": []
 }
