@@ -92,6 +92,22 @@
     "t": "New difficulty: Extreme",
     "b": "Clear all 10 Hard stages of a chapter to unlock Extreme for that chapter.\n\nEnemies are far tougher than on Hard, and they attack more often.\n\n- Crystals for each first clear\n- Clear all 10 for crystals and a higher level cap\n\nChoose it from \"Normal / Hard / Extreme\" at the top of the stage list.\n\nAlso, enemies from Chapter 3 onward now have slightly more HP (attack unchanged)."
    }
+  },
+  {
+   "id": "n_haigo",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_haigo.jpg",
+   "url": "https://apps.apple.com/jp/app/id6833024433",
+   "btn": "App Store で見る",
+   "t": "新作「配合図書館」配信開始",
+   "b": "新作「配合図書館」を配信しました（iPhone・基本無料）。\n\n古い図書館の本からあふれたインクの獣たちを仲間にして、2ひきを配合すると、思いもよらない子が生まれます。\n\n・151ひきのインクの獣\n・親の才能を選んで受けつぐ配合\n・飛び出す絵本の5冊の物語\n・戦いはオート、ここぞで必殺わざ\n\nよかったら遊んでみてください。",
+   "en": {
+    "t": "New game: Haigo Library",
+    "btn": "View on the App Store",
+    "b": "Our new game \"Haigo Library\" is out now (iPhone, free to play; Japanese only).\n\nTeam up with ink beasts that spilled out of old library books, and breed two of them to hatch something new.\n\n- 151 ink beasts\n- Pass down the talents you choose\n- Five pop-up storybooks\n- Auto battles with special moves"
+   }
   }
  ],
  "gacha": {

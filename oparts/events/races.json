@@ -442,6 +442,21 @@
    "title_en": "New mech: SHIN",
    "text_ja": "白い狼の新機体「シン」が登場しました。\n\n・近接武器に特化。近接を当てるたびに、次の一撃が速くなる「群狼」\n・新しい近接の部品：大太刀・双牙の爪・鎖鎌・研ぎ石・鞘・狼の紋章\n・近接の強化と遺物も追加\n・ファントムも強化：回避した直後の近接は必ず会心\n\n開発の「近接兵装」→「機体：シン」で作れます（ティア3から）。\nシンだけの裏回路もあります。ヒントは回路図鑑で。",
    "text_en": "The white wolf mech SHIN has arrived.\n\n- Built for melee. \"Wolfpack\": every melee hit speeds up the next strike\n- New melee parts: Great Blade, Twin Fang Claws, Chain Sickle, Whetstone, Scabbard, Wolf Crest\n- New melee upgrades and relics\n- Phantom buffed: melee right after an evade always crits\n\nDevelop it from \"Melee Arms\" > \"Mech: Shin\" (from Tier 3).\nShin has a secret circuit too."
+  },
+  {
+   "id": "haigo1",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_haigo.jpg",
+   "url": "https://apps.apple.com/jp/app/id6833024433",
+   "title": "新作「配合図書館」配信開始",
+   "text": "新作「配合図書館」を配信しました（iPhone・基本無料）。\n\n古い図書館の本からあふれたインクの獣たちを仲間にして、2ひきを配合すると、思いもよらない子が生まれます。\n\n・151ひきのインクの獣\n・親の才能を選んで受けつぐ配合\n・飛び出す絵本の5冊の物語\n・戦いはオート、ここぞで必殺わざ\n\nよかったら遊んでみてください。",
+   "title_ja": "新作「配合図書館」配信開始",
+   "text_ja": "新作「配合図書館」を配信しました（iPhone・基本無料）。\n\n古い図書館の本からあふれたインクの獣たちを仲間にして、2ひきを配合すると、思いもよらない子が生まれます。\n\n・151ひきのインクの獣\n・親の才能を選んで受けつぐ配合\n・飛び出す絵本の5冊の物語\n・戦いはオート、ここぞで必殺わざ\n\nよかったら遊んでみてください。",
+   "title_en": "New game: Haigo Library",
+   "text_en": "Our new game \"Haigo Library\" is out now (iPhone, free to play; Japanese only).\n\nTeam up with ink beasts that spilled out of old library books, and breed two of them to hatch something new.\n\n- 151 ink beasts\n- Pass down the talents you choose\n- Five pop-up storybooks\n- Auto battles with special moves",
+   "btn_ja": "App Store で見る",
+   "btn_en": "View on the App Store"
   }
  ],
  "races3": [
