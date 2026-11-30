@@ -443,5 +443,71 @@
    "text_ja": "白い狼の新機体「シン」が登場しました。\n\n・近接武器に特化。近接を当てるたびに、次の一撃が速くなる「群狼」\n・新しい近接の部品：大太刀・双牙の爪・鎖鎌・研ぎ石・鞘・狼の紋章\n・近接の強化と遺物も追加\n・ファントムも強化：回避した直後の近接は必ず会心\n\n開発の「近接兵装」→「機体：シン」で作れます（ティア3から）。\nシンだけの裏回路もあります。ヒントは回路図鑑で。",
    "text_en": "The white wolf mech SHIN has arrived.\n\n- Built for melee. \"Wolfpack\": every melee hit speeds up the next strike\n- New melee parts: Great Blade, Twin Fang Claws, Chain Sickle, Whetstone, Scabbard, Wolf Crest\n- New melee upgrades and relics\n- Phantom buffed: melee right after an evade always crits\n\nDevelop it from \"Melee Arms\" > \"Mech: Shin\" (from Tier 3).\nShin has a secret circuit too."
   }
+ ],
+ "races3": [
+  {
+   "id": "rx2612",
+   "name": "聖夜の防衛線",
+   "sub": "クリスマス特別レース",
+   "start": "2026-12-18",
+   "end": "2027-01-01",
+   "mech": "guardian",
+   "tier": 3,
+   "mod": "noheal",
+   "seed": 26121801,
+   "tries": 3,
+   "desc": "全員が同じ機体・同じ地図で潜る。\n消耗戦の週：戦闘のあとに自己修復しない。\nアオイ仕様のガーディアンで、聖夜を守りきれ。",
+   "rewards": [
+    {
+     "area": 2,
+     "crystal": 20
+    },
+    {
+     "area": 3,
+     "crystal": 30
+    },
+    {
+     "area": 5,
+     "paint": "ogaoi"
+    },
+    {
+     "area": 6,
+     "crystal": 40,
+     "data": 600,
+     "op": 1
+    },
+    {
+     "area": 8,
+     "crystal": 60,
+     "title": "聖夜の守り手"
+    }
+   ],
+   "cut": {
+    "mechs": [
+     "guardian"
+    ],
+    "tag": "クリスマス特別レース",
+    "line": "盾を構えて、聖夜を守れ。"
+   },
+   "theme": {
+    "col": "#3a6cff",
+    "n": "聖夜"
+   },
+   "skin": "ogaoi"
+  }
+ ],
+ "notice3": [
+  {
+   "id": "aoi1218",
+   "from": "2026-12-18",
+   "to": "2027-01-01",
+   "img": "aoi",
+   "title_ja": "クリスマスの走破レース「聖夜の防衛線」",
+   "title_en": "Christmas Race: Holy Night Defense",
+   "text_ja": "12月18日から12月31日まで、クリスマスの特別レース「聖夜の防衛線」を開きます。\n\n全員が ORANGE GEAR のアオイをまとったガーディアンで潜ります。エリア5まで進むと、その姿「アオイ仕様」がもらえます（ガーディアン専用）。\n\n「挑戦」の画面から遊べます。",
+   "text_en": "From Dec 18 to Dec 31, the special Christmas race \"Holy Night Defense\" is open.\n\nEveryone dives as a Guardian wearing Aoi from ORANGE GEAR. Reach Area 5 to get that look, \"Aoi Style\" (Guardian only).\n\nPlay it from the Challenge screen.",
+   "title": "クリスマスの走破レース「聖夜の防衛線」",
+   "text": "12月18日から12月31日まで、クリスマスの特別レース「聖夜の防衛線」を開きます。\n\n全員が ORANGE GEAR のアオイをまとったガーディアンで潜ります。エリア5まで進むと、その姿「アオイ仕様」がもらえます（ガーディアン専用）。\n\n「挑戦」の画面から遊べます。"
+  }
  ]
 }
