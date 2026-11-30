@@ -273,6 +273,17 @@
  ],
  "notice": [
   {
+   "id": "bug146pvp",
+   "from": "2026-11-30",
+   "to": "2026-12-20",
+   "title": "PvPのフリーズについて",
+   "text": "バージョン1.4.6で、コアバトルPvPの戦闘画面に入るとゲームが止まる（フリーズする）不具合が起きています。ご迷惑をおかけして申し訳ありません。\n\n次のアップデート（1.4.7）で直します。\nそれまでは、設定の「曲（BGM）」の音量を 0 にしてから遊ぶと、フリーズを避けられます。",
+   "title_ja": "【不具合】PvPの戦闘でフリーズする件",
+   "text_ja": "バージョン1.4.6で、コアバトルPvPの戦闘画面に入るとゲームが止まる（フリーズする）不具合が起きています。ご迷惑をおかけして申し訳ありません。\n\n次のアップデート（1.4.7）で直します。\nそれまでは、設定の「曲（BGM）」の音量を 0 にしてから遊ぶと、フリーズを避けられます。",
+   "title_en": "[Known issue] Freeze in PvP battles",
+   "text_en": "In version 1.4.6, the game may freeze when entering a Core Battle PvP fight. We apologize for the trouble.\n\nThis will be fixed in the next update (1.4.7).\nUntil then, set the Music (BGM) volume to 0 in Settings before playing to avoid the freeze."
+  },
+  {
    "id": "og1",
    "from": "2026-11-19",
    "to": "2026-12-21",
