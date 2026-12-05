@@ -8,6 +8,33 @@
    "end": "2026-11-15T00:00:00+09:00",
    "data": "edo_matsuri_night.json",
    "v": "202610241410"
+  },
+  {
+   "id": "taiko_moon",
+   "title": "Taiko Under the Moon",
+   "jp": "月下の太鼓",
+   "start": "2026-12-06T00:00:00+09:00",
+   "end": "2026-12-20T00:00:00+09:00",
+   "data": "taiko_moon.json",
+   "v": "202612051225"
+  },
+  {
+   "id": "lanterns_asakusa",
+   "title": "Lanterns of Asakusa",
+   "jp": "浅草の灯",
+   "start": "2026-12-20T00:00:00+09:00",
+   "end": "2027-01-03T00:00:00+09:00",
+   "data": "lanterns_asakusa.json",
+   "v": "202612051225"
+  },
+  {
+   "id": "bon_fire",
+   "title": "Festival Road",
+   "jp": "祭りの道",
+   "start": "2027-01-03T00:00:00+09:00",
+   "end": "2027-01-17T00:00:00+09:00",
+   "data": "bon_fire.json",
+   "v": "202612051225"
   }
  ]
 }
