@@ -149,42 +149,16 @@
    }
   },
   {
-   "id": "n_112shizuri",
-   "from": "2026-12-17",
+   "id": "n_112new3",
+   "from": "2026-12-10",
    "ver": "1.0.12",
    "pop": 1,
-   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_shizuri.jpg",
-   "t": "新キャラ「シズリ」ピックアップ",
-   "b": "宵闇の双刀使い、シズリ（TIER 1）がガチャに登場しました。12/17からの1週間はピックアップ、次の週も2人目のピックアップで出やすくなっています。\n\n影分身：つまんで動かすと、動く前のマスに影が残ります。影も、その番にはさむ1人になります。\n\nクロとの共鳴「夜影共鳴」もあります。",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_new3.jpg",
+   "t": "新キャラ3人 ピックアップ",
+   "b": "TIER 1 の新しい仲間が3人、ガチャに登場しました。12/10からの1週間はシズリがピックアップ、ミネとコトハも2人目のピックアップで出やすくなっています。次の週も3人とも出やすいままです。\n\n・シズリ（宵闇の双刀）：つまんで動かすと、動く前のマスに影が残り、影もはさむ\n・ミネ（城門の盾）：隣の仲間をかばう。必殺「城壁の誓い」で3ターン全員の受けるダメージ-60%\n・コトハ（聖域の歌）：2マス以内を直す。必殺「聖域の歌」で全員を50%回復＋威力アップ\n\nクリスマスガチャ（サンタ・モモ）とは別のガチャです。",
    "en": {
-    "t": "New character: Shizuri pickup",
-    "b": "Shizuri (TIER 1), the twin-blade fighter of dusk, is now in the gacha. She is the featured pickup for the week from 12/17, and the second pickup the week after.\n\nShadow Clone: when you drag her, a shadow stays on the square she left. The shadow also counts as one side of a pincer that turn.\n\nShe also has a Bond with Kuro: \"Night Shadow Bond\"."
-   }
-  },
-  {
-   "id": "n_112mine",
-   "from": "2026-12-24",
-   "ver": "1.0.12",
-   "pop": 1,
-   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_mine.jpg",
-   "t": "新キャラ「ミネ」ピックアップ",
-   "b": "城門の盾の騎士、ミネ（TIER 1）がガチャに登場しました。12/24からの1週間はピックアップ、次の週も2人目のピックアップです。\n\n・かばう：隣の味方への攻撃を代わりに受ける\n・特技「鉄の門」：受けるダメージ-20%、殴られると反撃と必殺ゲージ\n・必殺「城壁の誓い」：3ターンの間、全員の受けるダメージ-60%＋全員を15%回復\n\n試練の間や深淵の塔の重い攻撃に強い、はじめての TIER 1 の盾です。",
-   "en": {
-    "t": "New character: Mine pickup",
-    "b": "Mine (TIER 1), the shield knight of the gate, is now in the gacha. She is the featured pickup for the week from 12/24, and the second pickup the week after.\n\n- Cover: takes attacks aimed at adjacent allies\n- Trait \"Iron Gate\": -20% damage taken; when hit, she strikes back and gains Special gauge\n- Special \"Rampart Oath\": all allies take -60% damage for 3 turns and heal 15% HP\n\nThe first TIER 1 shield, built for the heavy hits of the Trial Hall and the Abyss Tower."
-   }
-  },
-  {
-   "id": "n_112kotoha",
-   "from": "2026-12-31",
-   "ver": "1.0.12",
-   "pop": 1,
-   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_kotoha.jpg",
-   "t": "新キャラ「コトハ」ピックアップ",
-   "b": "鐘の塔の歌う整備士、コトハ（TIER 1）がガチャに登場しました。12/31からの1週間はピックアップ、次の週も2人目のピックアップです。\n\n・整備：自分の番の終わりに、2マス以内の味方を直す\n・特技「祈りの声」：はさむと隣を回復・番の終わりに自分も回復\n・必殺「聖域の歌」：全員を50%回復＋そのターン全員の威力+30%\n\nミネとの共鳴「城と歌の共鳴」もあります。",
-   "en": {
-    "t": "New character: Kotoha pickup",
-    "b": "Kotoha (TIER 1), the singing mechanic of the bell tower, is now in the gacha. She is the featured pickup for the week from 12/31, and the second pickup the week after.\n\n- Mend: repairs allies within 2 squares at the end of her turn\n- Trait \"Voice of Prayer\": heals adjacent allies when pincering, and heals herself each turn\n- Special \"Sanctum Song\": heals all allies by 50% HP and gives +30% damage that turn\n\nShe also has a bond with Mine: \"Castle and Song Bond\"."
+    "t": "Three new characters: pickup",
+    "b": "Three new TIER 1 allies are now in the gacha. From 12/10, Shizuri is the featured pickup for one week, and Mine and Kotoha are second pickups. The week after, all three stay easier to get.\n\n- Shizuri (twin blades of dusk): when you drag her, a shadow stays on the square she left and also counts in pincers\n- Mine (shield of the gate): covers adjacent allies. Special \"Rampart Oath\": all allies take -60% damage for 3 turns\n- Kotoha (song of the sanctum): repairs allies within 2 squares. Special \"Sanctum Song\": heals all allies by 50% and boosts damage\n\nThis is separate from the Christmas gacha (Santa Momo)."
    }
   }
  ],
@@ -242,38 +216,36 @@
     "from": 2,
     "pu": [],
     "main": [
-     2
-    ]
-   },
-   {
-    "h": "shizuri",
-    "from": 3,
-    "pu": [
-     4
-    ],
-    "main": [
      3
     ]
    },
    {
-    "h": "mine",
-    "from": 4,
+    "h": "shizuri",
+    "from": 2,
     "pu": [
-     5
+     3
     ],
     "main": [
-     4
+     2
     ]
    },
    {
-    "h": "kotoha",
-    "from": 5,
+    "h": "mine",
+    "from": 2,
     "pu": [
-     6
+     2,
+     3
     ],
-    "main": [
-     5
-    ]
+    "main": []
+   },
+   {
+    "h": "kotoha",
+    "from": 2,
+    "pu": [
+     2,
+     3
+    ],
+    "main": []
    }
   ]
  }
