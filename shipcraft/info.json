@@ -23,6 +23,22 @@
     "t": "Two new raid bosses and deeper layers at World's End",
     "b": "Raid bosses now rotate among four, changing every week.\n\n- Phantom Galleon: break its glowing lanterns to raise damage to the body. It sometimes fades into mist and shots pass through. Watch out for broadsides, chains and ghostly shells\n- Aspidochelone, the Island Turtle: break its glowing crystals. Shots barely hurt it while it hides in its shell. Watch out for its burst, great waves and bites\n\nNew sails and crests have been added to the damage tier rewards.\n\nWorld's End also gets new layer conditions \"Gale\" and \"Curse\", new lords \"Storm Queen\" (Layer 40) and \"Mirror Admiral\" (Layer 50), and new legendary ships \"Thunder Ship\" and \"Golden Flagship\"."
    }
+  },
+  {
+   "id": "n_majobro",
+   "from": "2026-12-05",
+   "to": "2027-01-04",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_majobro.jpg",
+   "url": "https://apps.apple.com/jp/app/id6842382376",
+   "btn": "App Store で見る",
+   "t": "新作「マジョブロ」配信開始",
+   "b": "新作「マジョブロ」を配信しました（iPhone・基本無料）。\n\n魔女の魔法で、浮島に建つ積み木の城をガラガラくずす物理パズルです。ブロックが1つ1つ物理で動くので、狙う場所で崩れ方が毎回変わります。\n\n・指一本で狙って、はなすだけ\n・9人の魔女と9つの魔法\n・炎のあとに氷で「熱衝撃」など、順番で決まる連携\n・冒険36ステージ＋ハード、無限の塔、今日の城\n\nすき間時間に、気軽に爽快感をどうぞ。",
+   "en": {
+    "t": "New game: MAJOBRO",
+    "btn": "View on the App Store",
+    "b": "Our new game \"MAJOBRO\" is out now (iPhone, free; Japanese only).\n\nSmash floating block castles with witch magic. Every block is real physics, so each collapse changes with where you aim.\n\n- Aim with one finger, release to cast\n- 9 witches, 9 spells\n- Order-based combos, like fire then ice\n- 36 stages + Hard, Endless Tower, Daily Castle\n\nA quick, satisfying break anytime."
+   }
   }
  ],
  "gift": []
