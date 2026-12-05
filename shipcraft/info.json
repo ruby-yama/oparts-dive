@@ -11,6 +11,18 @@
     "t": "[Known issues] Fixing two bugs that block progress",
     "b": "We found two bugs. We are sorry for the trouble.\n\n1. If the app closed during a boss sea battle, you could get stuck on the map when reopening it.\n2. On small screens (iPhone SE, Display Zoom), the Fleet storage was hidden and parts could not be selected.\n\nA fix for both (version 1.0.4) is now in App Review. Please update the app once it is released.\n\n- Saves stuck by issue 1 will resume from the boss battle after updating. Your ships, parts and gold are safe."
    }
+  },
+  {
+   "id": "n_108raid",
+   "from": "2026-12-07",
+   "ver": "1.0.8",
+   "pop": 1,
+   "t": "討伐戦に新しい主が2体・世界の果てに新しい層",
+   "b": "今週から討伐戦の主は4体が週ごとに入れかわります。\n\n・亡霊の巨船 ファントム・ガレオン：光るランタンを砕くと本体へのダメージが増える。ときどき霧に消えて弾がすり抜ける。舷側の一斉砲撃・鎖・亡霊の砲弾に気をつけて\n・島喰らいの大亀 アスピドケロン：光る結晶を砕く。甲羅にこもると弾が効きにくい。出てくる時の衝撃・大波・噛みつきに気をつけて\n\n新しい帆と紋章もダメージの段のごほうびに入りました。\n\n世界の果てにも、新しい層の条件「突風」「呪い」、層の主「雷雲の女王」（第40層）・「鏡の提督」（第50層）、伝説の船「雷鳴艦」「黄金の旗艦」が加わりました。",
+   "en": {
+    "t": "Two new raid bosses and deeper layers at World's End",
+    "b": "Raid bosses now rotate among four, changing every week.\n\n- Phantom Galleon: break its glowing lanterns to raise damage to the body. It sometimes fades into mist and shots pass through. Watch out for broadsides, chains and ghostly shells\n- Aspidochelone, the Island Turtle: break its glowing crystals. Shots barely hurt it while it hides in its shell. Watch out for its burst, great waves and bites\n\nNew sails and crests have been added to the damage tier rewards.\n\nWorld's End also gets new layer conditions \"Gale\" and \"Curse\", new lords \"Storm Queen\" (Layer 40) and \"Mirror Admiral\" (Layer 50), and new legendary ships \"Thunder Ship\" and \"Golden Flagship\"."
+   }
   }
  ],
  "gift": []
