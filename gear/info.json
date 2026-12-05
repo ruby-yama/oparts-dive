@@ -108,6 +108,58 @@
     "btn": "View on the App Store",
     "b": "Our new game \"Haigo Library\" is out now (iPhone, free to play; Japanese only).\n\nTeam up with ink beasts that spilled out of old library books, and breed two of them to hatch something new.\n\n- 151 ink beasts\n- Pass down the talents you choose\n- Five pop-up storybooks\n- Auto battles with special moves"
    }
+  },
+  {
+   "id": "n_112lb",
+   "from": "2026-12-05",
+   "ver": "1.0.12",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_lb.jpg",
+   "t": "新しい育成「限界突破」",
+   "b": "★5になったキャラに、もう一段の育成ができました。\n\n・★5のあと、同じキャラが出ると ◆+1（◆5まで）\n・変換コイン20枚でも ◆+1 できます\n・◆1つごとに、体力と威力 +4%・レベルの上限 +2\n・◆5「真・覚醒」：必殺 ×1.15、戦いの始めに必殺ゲージ +20\n\n◆5のあとに同じキャラが出た時は、今までどおり変換コインになります。",
+   "en": {
+    "t": "New growth: Limit Break",
+    "b": "Characters at ★5 can now grow one step further.\n\n- After ★5, getting the same character gives ◆+1 (up to ◆5)\n- You can also use 20 Exchange Coins for ◆+1\n- Each ◆: HP and attack +4%, level cap +2\n- ◆5 \"True Awakening\": Special ×1.15 and +20 Special gauge at the start of battle\n\nAfter ◆5, duplicates turn into Exchange Coins as before."
+   }
+  },
+  {
+   "id": "n_112trial",
+   "from": "2026-12-05",
+   "ver": "1.0.12",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_trial.jpg",
+   "t": "新コンテンツ「試練の間」",
+   "b": "エクストリームのさらに上、5つの面ができました。\n\nエクストリームの章を1つ全部突破すると開きます。ロビーの「モード」から入れます。\n\n・狂化の間：敵の攻撃 ×1.3\n・鉄壁の間：敵の体力 ×1.6\n・静寂の間：必殺ゲージは0から・たまり方が半分\n・激化の間：ターンごとに敵の攻撃 +8%\n・終焉の間：全部の決まり\n\n初めての突破でクリスタル。終焉の間は変換コインも手に入ります。",
+   "en": {
+    "t": "New mode: Trial Hall",
+    "b": "Five new halls above Extreme.\n\nThey open when you clear every Extreme stage in a chapter. Enter from \"Mode\" in the lobby.\n\n- Hall of Rage: enemy attack ×1.3\n- Hall of Iron: enemy HP ×1.6\n- Hall of Silence: Special gauge starts at 0 and fills at half speed\n- Hall of Fury: enemy attack +8% every turn\n- Hall of the End: all of the rules\n\nFirst clears give Crystals. The Hall of the End also gives Exchange Coins."
+   }
+  },
+  {
+   "id": "n_112pvp",
+   "from": "2026-12-05",
+   "ver": "1.0.12",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_pvp.jpg",
+   "t": "対人戦が変わりました",
+   "b": "対人戦の相手も、必殺と特技を使うようになりました。相手の下の紫のゲージが満タンになると必殺が来ます。\n\n・毎週の順位のごほうび：10位までは変換コインとクリスタルを上乗せ\n・レートの到達ごほうび：1200／1400／1600／1800 でクリスタルと称号（1回きり）\n\n手に入れた称号は、対人戦の名前の横に出ます。",
+   "en": {
+    "t": "Versus has changed",
+    "b": "Opponents in Versus now use Specials and traits too. When the purple gauge under an enemy is full, a Special is coming.\n\n- Weekly rank rewards: Top 10 get extra Exchange Coins and Crystals\n- Rating rewards: Crystals and a title at 1200 / 1400 / 1600 / 1800 (once each)\n\nYour title appears next to your name in Versus."
+   }
+  },
+  {
+   "id": "n_112shizuri",
+   "from": "2027-01-14",
+   "ver": "1.0.12",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n112_shizuri.jpg",
+   "t": "新キャラ「シズリ」ピックアップ",
+   "b": "宵闇の双刀使い、シズリ（TIER 1）がガチャに登場しました。2週間のピックアップです。\n\n影分身：つまんで動かすと、動く前のマスに影が残ります。影も、その番にはさむ1人になります。\n\nクロとの共鳴「夜影共鳴」もあります。",
+   "en": {
+    "t": "New character: Shizuri pickup",
+    "b": "Shizuri (TIER 1), the twin-blade fighter of dusk, is now in the gacha. The pickup lasts 2 weeks.\n\nShadow Clone: when you drag her, a shadow stays on the square she left. The shadow also counts as one side of a pincer that turn.\n\nShe also has a Bond with Kuro: \"Night Shadow Bond\"."
+   }
   }
  ],
  "gacha": {
@@ -165,6 +217,15 @@
     "pu": [],
     "main": [
      2
+    ]
+   },
+   {
+    "h": "shizuri",
+    "from": 7,
+    "pu": [],
+    "main": [
+     7,
+     8
     ]
    }
   ]
