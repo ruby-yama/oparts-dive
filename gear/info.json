@@ -176,6 +176,22 @@
     "btn": "View on the App Store",
     "b": "Our new game \"MAJOBRO\" is out now (iPhone, free; Japanese only).\n\nSmash floating block castles with witch magic. Every block is real physics, so each collapse changes with where you aim.\n\n- Aim with one finger, release to cast\n- 9 witches, 9 spells\n- Order-based combos, like fire then ice\n- 36 stages + Hard, Endless Tower, Daily Castle\n\nA quick, satisfying break anytime."
    }
+  },
+  {
+   "id": "n_xp_oparts",
+   "from": "2026-12-06",
+   "to": "2027-01-05",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_oparts.jpg",
+   "url": "https://apps.apple.com/jp/app/id6824476093",
+   "btn": "App Store で見る",
+   "t": "ORANGE GEAR の300年後の世界「OPARTS DIVE」",
+   "b": "ミカたちが止めた芯の欠片は、三百年後「オーパーツ」と呼ばれるようになりました。\n\nその世界を描いたのが、同じ開発の「OPARTS DIVE」（iPhone・基本無料）です。\n\n・遺跡に潜る、ロボットのローグライク\n・部品を並べてつなぐと「回路」が成立して強くなる\n・ファンネル、ビット、近接特化の新機体シン\n\nギアを遊んでくれたあなたに、その先の物語もぜひ。",
+   "en": {
+    "t": "OPARTS DIVE: the world 300 years after ORANGE GEAR",
+    "btn": "View on the App Store",
+    "b": "The core fragments Mika and friends stopped came to be called \"OPARTS\" three hundred years later.\n\nThat world is the setting of OPARTS DIVE (iPhone, free), from the same developer.\n\n- A robot roguelike where you dive into ruins\n- Arrange parts to complete circuits and grow stronger\n- Funnels, bits, and the new melee mech Shin\n\nIf you enjoyed GEAR, see what comes next."
+   }
   }
  ],
  "gacha": {

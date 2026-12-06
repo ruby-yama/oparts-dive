@@ -39,6 +39,22 @@
     "btn": "View on the App Store",
     "b": "Our new game \"MAJOBRO\" is out now (iPhone, free; Japanese only).\n\nSmash floating block castles with witch magic. Every block is real physics, so each collapse changes with where you aim.\n\n- Aim with one finger, release to cast\n- 9 witches, 9 spells\n- Order-based combos, like fire then ice\n- 36 stages + Hard, Endless Tower, Daily Castle\n\nA quick, satisfying break anytime."
    }
+  },
+  {
+   "id": "n_xp_gear",
+   "from": "2026-12-06",
+   "to": "2027-01-05",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_gear.jpg",
+   "url": "https://apps.apple.com/jp/app/id6834894960",
+   "btn": "App Store で見る",
+   "t": "同じ開発のおすすめ「ORANGE GEAR」",
+   "b": "船を組むのが好きなら、体に部品を組むバトルRPG「ORANGE GEAR」（iPhone・基本無料）もどうぞ。\n\n・機械の手足の少女たちを、指でつまんで動かす\n・敵を2人ではさむと攻撃する「はさみ撃ち」\n・部品の置き方で、攻撃のしかたが変わる\n\n12/10 から新キャラ3人のピックアップも始まります。",
+   "en": {
+    "t": "Also from us: ORANGE GEAR",
+    "btn": "View on the App Store",
+    "b": "If you like building ships, try ORANGE GEAR (iPhone, free), a battle RPG where you build parts into your fighters.\n\n- Drag girls with mechanical limbs around the board\n- Sandwich an enemy between two allies to attack\n- Where you place parts changes how you attack\n\nThree new characters arrive on 12/10."
+   }
   }
  ],
  "gift": []
