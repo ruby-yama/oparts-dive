@@ -37,9 +37,37 @@
     "t": "Fireworks Festival is live / Arena open",
     "b": "The limited-time event \"Fireworks Festival\" is on until Dec 16.\nClear Chapter 1 to join. Collect event tickets and open boxes to get the limited weapon \"Firework Mortar\".\n\nThe Arena is now open (clear Chapter 1 to enter).\n- Core Raid: everyone damages one core together and competes on total and rank (3 runs a day).\n- Versus: fight other players' teams and raise your rating (5 fights a day). Your rating at the end of the week earns crystals."
    }
+  },
+  {
+   "id": "n_sale1207",
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_sale1207.jpg",
+   "t": "クリスタル2割引きセール",
+   "b": "クリスマスガチャの開催を記念して、12/13（日）まで、ショップのクリスタルがすべて2割引きです。\n\n・クリスタル 300：¥480 → ¥380\n・クリスタル 1,000：¥1,480 → ¥1,180\n・クリスタル 2,200：¥2,980 → ¥2,380\n\nさらに、全員にクリスタル50をプレゼント中です。お知らせの「メール」から受け取ってください。\n\n※値段は App Store に表示される額が正しい額です。",
+   "en": {
+    "t": "Christmas Sale: 20% off Crystals",
+    "b": "To celebrate the Christmas gacha, all Crystal packs in the Shop are 20% off until Dec 13 (Sun).\n\n- 300 Crystals: 480 → 380 yen\n- 1,000 Crystals: 1,480 → 1,180 yen\n- 2,200 Crystals: 2,980 → 2,380 yen\n\nEveryone also gets 50 Crystals. Claim them from Mail.\n\n*Prices outside Japan follow the App Store."
+   }
   }
  ],
- "mail": [],
+ "mail": [
+  {
+   "id": "m_sale1207",
+   "from": "2026-12-07",
+   "to": "2026-12-20",
+   "t": "クリスマスセール記念プレゼント",
+   "b": "いつも遊んでくれてありがとうございます。\nクリスマスセールの記念に、クリスタル50をお届けします。",
+   "en": {
+    "t": "Christmas Sale Gift",
+    "b": "Thank you for playing.\nHere are 50 Crystals to celebrate the Christmas Sale."
+   },
+   "gift": {
+    "gems": 50
+   }
+  }
+ ],
  "news2": [
   {
    "id": "n_109tower",
