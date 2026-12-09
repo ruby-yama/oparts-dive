@@ -220,6 +220,19 @@
     "btn": "View on the App Store",
     "b": "The core fragments Mika and friends stopped came to be called \"OPARTS\" three hundred years later.\n\nThat world is the setting of OPARTS DIVE (iPhone, free), from the same developer.\n\n- A robot roguelike where you dive into ruins\n- Arrange parts to complete circuits and grow stronger\n- Funnels, bits, and the new melee mech Shin\n\nIf you enjoyed GEAR, see what comes next."
    }
+  },
+  {
+   "id": "n_114aw",
+   "from": "2026-12-10",
+   "ver": "1.0.14",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n114_aw.jpg",
+   "t": "新しい育成「覚醒」",
+   "b": "★4になった仲間が、もう一段強くなれるようになりました。\n\n・★4の仲間は「覚醒の試練」に挑めます（ロビーの「モード」から）。その子1人が倒れたら負けの手強い戦いです。勝つと覚醒します\n・覚醒した仲間は「2段階の必殺」：必殺ゲージが満タンのまま待つと、さらに強い覚醒必殺になります\n・TIER 1 の仲間は、覚醒すると絵と全身の動きが覚醒の姿に変わります。くわしい画面で見比べたり、元の姿に戻したりできます\n\nほかにも、エクストリームの上の「インフェルノ」、強くなった芯の討伐（部位破壊・全体攻撃）、週替わりのしばり戦が加わりました。第二部 第9章・第10章は 12/28 から遊べます。",
+   "en": {
+    "t": "New growth: Awakening",
+    "b": "Allies at ★4 can now grow one step further.\n\n- ★4 allies can take the Awakening Trial (from \"Mode\" in the lobby). It is a tough battle that you lose if that ally falls. Win to awaken them\n- Awakened allies get a two-stage Special: keep the Special gauge full and it becomes an even stronger Awakened Special\n- TIER 1 allies change to new awakened art and full-body animation. Compare or switch back on the details screen\n\nAlso new: Inferno (above Extreme), a stronger Core Raid (Part Breaks and all-out attacks), and weekly Bind Battle rules. Part 2, Chapters 9 and 10, open on Dec 28."
+   }
   }
  ],
  "gacha": {
