@@ -57,5 +57,20 @@
    }
   }
  ],
- "gift": []
+ "gift": [
+  {
+   "id": "passfix1214",
+   "from": "2026-12-12",
+   "to": "2027-01-31",
+   "ver": "1.0.14",
+   "pass": true,
+   "gold": 0,
+   "t": "航海パス限定部品のお返しとお詫び",
+   "b": "「まとめて分解」で航海パス限定の部品（双頭砲・羅針盤・提督の紋章）が分解されてしまう不具合がありました。申し訳ありません。1.0.14 から限定部品は分解できなくなりました。受け取ると、受け取ったことがあるのに今どこにも無い限定部品が戻ります。",
+   "en": {
+    "t": "Returning Voyage Pass parts",
+    "b": "A bug let Bulk Scrap destroy Voyage Pass parts (Twin-head Cannon, Compass, Admiral's Crest). We're sorry. From 1.0.14 these parts can no longer be scrapped. Claim this to get back any pass parts you received but no longer own."
+   }
+  }
+ ]
 }
