@@ -71,6 +71,18 @@
     "t": "Returning Voyage Pass parts",
     "b": "A bug let Bulk Scrap destroy Voyage Pass parts (Twin-head Cannon, Compass, Admiral's Crest). We're sorry. From 1.0.14 these parts can no longer be scrapped. Claim this to get back any pass parts you received but no longer own."
    }
+  },
+  {
+   "id": "uqfix116",
+   "from": "2026-12-13",
+   "ver": "1.0.16",
+   "t": "ユニーク部品のおわび",
+   "b": "「まとめて分解」のあとにユニーク部品などが消える不具合がありました。手に入れたことがあり、今は無いユニーク部品を、種類ごとに1つずつお返しします。",
+   "uq": true,
+   "en": {
+    "t": "Unique parts returned",
+    "b": "A bug could remove unique parts after Bulk Scrap. Unique parts you have owned but no longer have are returned, one of each."
+   }
   }
  ]
 }
