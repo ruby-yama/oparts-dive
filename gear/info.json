@@ -50,6 +50,19 @@
     "t": "Christmas Sale: 20% off Crystals",
     "b": "To celebrate the Christmas gacha, all Crystal packs in the Shop are 20% off until Dec 13 (Sun).\n\n- 300 Crystals: 480 → 380 yen\n- 1,000 Crystals: 1,480 → 1,180 yen\n- 2,200 Crystals: 2,980 → 2,380 yen\n\nEveryone also gets 50 Crystals. Claim them from Mail.\n\n*Prices outside Japan follow the App Store."
    }
+  },
+  {
+   "id": "n_nyp27",
+   "from": "2026-12-15",
+   "to": "2027-01-03",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_nyp27.jpg",
+   "t": "年末年始プレゼント 合計1,300クリスタル",
+   "b": "いつも遊んでくれてありがとうございます。\n年末年始は、メールでクリスタルを毎日のようにお届けします。\n\n・12/15（月）：クリスタル500\n・12/17〜12/31：2日おきにクリスタル100（全部で8回）\n\n合計1,300クリスタルです。お知らせの「メール」から受け取ってください。メールは1/15まで受け取れます。",
+   "en": {
+    "t": "Holiday Gifts: 1,300 Crystals",
+    "b": "Thank you for playing.\nOver the holidays, we will send you Crystals by Mail.\n\n- Dec 15 (Mon): 500 Crystals\n- Dec 17 to Dec 31: 100 Crystals every other day (8 times)\n\n1,300 Crystals in total. Claim them from Mail. Mails can be claimed until Jan 15."
+   }
   }
  ],
  "mail": [
@@ -65,6 +78,146 @@
    },
    "gift": {
     "gems": 50
+   }
+  },
+  {
+   "id": "m_nyp_1215",
+   "from": "2026-12-15",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（はじめ）",
+   "b": "年末年始プレゼントのはじめの分です。クリスタル500をお届けします。\n12/17から12/31まで、2日おきにクリスタル100が届きます。",
+   "en": {
+    "t": "Holiday Gift (first)",
+    "b": "Here is the first holiday gift: 500 Crystals.\nFrom Dec 17 to Dec 31, 100 Crystals arrive every other day."
+   },
+   "gift": {
+    "gems": 500
+   }
+  },
+  {
+   "id": "m_nyp_1217",
+   "from": "2026-12-17",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（1/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (1/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1219",
+   "from": "2026-12-19",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（2/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (2/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1221",
+   "from": "2026-12-21",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（3/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (3/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1223",
+   "from": "2026-12-23",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（4/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (4/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1225",
+   "from": "2026-12-25",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（5/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (5/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1227",
+   "from": "2026-12-27",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（6/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (6/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1229",
+   "from": "2026-12-29",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（7/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (7/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_1231",
+   "from": "2026-12-31",
+   "to": "2027-01-15",
+   "t": "年末年始プレゼント（8/8）",
+   "b": "年末年始プレゼントです。クリスタル100をお届けします。",
+   "en": {
+    "t": "Holiday Gift (8/8)",
+    "b": "Here is a holiday gift: 100 Crystals."
+   },
+   "gift": {
+    "gems": 100
+   }
+  },
+  {
+   "id": "m_nyp_0101",
+   "from": "2027-01-01",
+   "to": "2027-01-15",
+   "t": "お年玉 クリスタル1,000",
+   "b": "あけましておめでとうございます。\nお年玉として、クリスタル1,000をお届けします。今年もよろしくお願いします。",
+   "en": {
+    "t": "New Year Gift: 1,000 Crystals",
+    "b": "Happy New Year!\nHere is a New Year gift of 1,000 Crystals. Thank you for playing this year too."
+   },
+   "gift": {
+    "gems": 1000
    }
   }
  ],
