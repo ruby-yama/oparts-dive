@@ -414,6 +414,19 @@
     "t": "Limited: Uniform Step-up Pack",
     "b": "A limited pack until Jan 31 (once per player, ¥2,980).\n\n- 4,300 Crystals (one full step-up lap = STEP 1-5, 50 pulls)\n\nThe 10th pull of STEP 5 always gives Uniform Kiiro. Buy it from the \"Uniform\" gacha tab or the top of the Shop. It also counts toward the first-purchase bonus (Akatsuki)."
    }
+  },
+  {
+   "id": "n_117stepbtn",
+   "from": "2026-12-16",
+   "to": "2026-12-31",
+   "ver": "1.0.17",
+   "pop": 1,
+   "t": "制服ステップアップの引き方について",
+   "b": "制服ステップアップを続けて引く時のお願いです。\n\n10回引いた後の結果画面に出る「1回」「5回」のボタンは、いつものガチャのボタンです。押してもステップは進みません。\n\n続きを引く時は、右上の「戻る」を押してガチャを開き直し、「制服」タブの「STEP」と書かれたボタンから引いてください。\n\n分かりにくい画面で申し訳ありません。次の更新で、結果画面からもそのまま次のステップを引けるように直します。",
+   "en": {
+    "t": "How to continue the Uniform Step-up",
+    "b": "A note for pulling the Uniform Step-up in a row.\n\nAfter a 10-pull, the \"1\" and \"5\" pull buttons on the result screen belong to the regular gacha. They do not advance your step.\n\nTo continue, tap Back at the top right, open the gacha again, and use the button marked \"STEP\" in the \"Uniform\" tab.\n\nSorry for the confusing screen. The next update will let you pull the next step right from the result screen."
+   }
   }
  ],
  "gacha": {
