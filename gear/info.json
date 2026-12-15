@@ -386,6 +386,34 @@
     "t": "New growth: Awakening",
     "b": "Allies at ★4 can now grow one step further.\n\n- ★4 allies can take the Awakening Trial (from \"Mode\" in the lobby). It is a tough battle that you lose if that ally falls. Win to awaken them\n- Awakened allies get a two-stage Special: keep the Special gauge full and it becomes an even stronger Awakened Special\n- TIER 1 allies change to new awakened art and full-body animation. Compare or switch back on the details screen\n\nAlso new: Inferno (above Extreme), a stronger Core Raid (Part Breaks and all-out attacks), and weekly Bind Battle rules. Part 2, Chapters 9 and 10, open on Dec 28."
    }
+  },
+  {
+   "id": "n_117step",
+   "from": "2026-12-15",
+   "to": "2027-01-31",
+   "ver": "1.0.17",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n117_step.jpg",
+   "t": "期間限定「制服ステップアップ」",
+   "b": "1/31までの期間限定ガチャです。\n\n・10回ずつ5段。段が進むほどお得になり、STEP 5 の10回目で新しい仲間「制服キイロ」（TIER 1）が必ず出ます\n・新しい仲間「制服アオイ」（TIER 2）。2人ではさむと「放課後共鳴」\n・開催中にガチャの「制服」タブを開いた人全員に「制服ミカ」（TIER 3）をプレゼント\n\n制服の3人は、元のキイロ・アオイ・ミカとは別の仲間です（同じ子どうしは一緒に出撃できません）。",
+   "en": {
+    "t": "Limited: Uniform Step-up",
+    "b": "A limited gacha until Jan 31.\n\n- 5 steps of 10 pulls. The deal gets better each step, and the 10th pull of STEP 5 always gives the new ally \"Uniform Kiiro\" (TIER 1)\n- New ally \"Uniform Aoi\" (TIER 2). Pincer with both for \"After-school Resonance\"\n- Everyone who opens the \"Uniform\" gacha tab during the event gets \"Uniform Mika\" (TIER 3) for free\n\nThe uniform girls are separate allies from Kiiro, Aoi and Mika (the same girl can't sortie twice)."
+   }
+  },
+  {
+   "id": "n_117pack",
+   "from": "2026-12-15",
+   "to": "2027-01-31",
+   "ver": "1.0.17",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n117_pack.jpg",
+   "t": "期間限定「制服ステップアップパック」",
+   "b": "1/31までの期間限定パックです（1人1回・¥2,980）。\n\n・クリスタル 4,300（ステップアップ1周分＝STEP 1〜5・50回）\n\nSTEP 5 の10回目で制服キイロが必ず出ます。ガチャの「制服」タブとショップの一番上から買えます。初めての購入のおまけ（アカツキ）にも数えます。",
+   "en": {
+    "t": "Limited: Uniform Step-up Pack",
+    "b": "A limited pack until Jan 31 (once per player, ¥2,980).\n\n- 4,300 Crystals (one full step-up lap = STEP 1-5, 50 pulls)\n\nThe 10th pull of STEP 5 always gives Uniform Kiiro. Buy it from the \"Uniform\" gacha tab or the top of the Shop. It also counts toward the first-purchase bonus (Akatsuki)."
+   }
   }
  ],
  "gacha": {
