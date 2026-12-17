@@ -586,5 +586,20 @@
     }
    ]
   }
+ ],
+ "notice5": [
+  {
+   "id": "voice1412",
+   "from": "2026-12-18",
+   "to": "2027-01-11",
+   "title": "共鳴の刻「三つの声」",
+   "title_ja": "共鳴の刻「三つの声」",
+   "title_en": "Resonance: The Three Voices",
+   "text_ja": "新しい週替わりの遊び「共鳴の刻」が始まりました。\n\n毎週、遺跡の底から三つの声（ともす声・むかえる声・うずめる声）が呼びあいます。どの声に聞かれるかは毎週サーバーが決めます（自分では選びません）。\n\n点は、闘技場・巨神討伐・今週の深層・毎日の挑戦・コアバトル PvP で自然にたまります（1人1週60点まで）。たくさんの人が参加した声が勝ちます。\n\n週が終わると、6点以上の人は自分の声の順位でクリスタル（◇150／100／70）。はじめての週はその声の紋（デカール）、声が1位の週はその声の光る外装がもらえます。3週ごとに新しい紋と外装になります。\n\n入口は格納庫の「遊び」の一覧から。",
+   "text_en": "Three voices call out each week: the Kindling, Welcoming and Burying Voices. The server picks yours. Play as usual (Arena, Titan Raid, Weekly Deep, Daily Challenge, Core Battle PvP) to earn up to 60 points a week. With 6+ points you get Crystals by your voice's rank (150/100/70). Your first week brings its crest; a #1 week brings its glowing gear. New ones every 3 weeks.",
+   "text": "新しい週替わりの遊び「共鳴の刻」が始まりました。",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_1412.jpg",
+   "imgu_en": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_1412_en.jpg"
+  }
  ]
 }
