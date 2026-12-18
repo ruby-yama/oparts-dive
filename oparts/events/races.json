@@ -595,9 +595,9 @@
    "title": "新モード「陣営戦」",
    "title_ja": "新モード「陣営戦」",
    "title_en": "New: Faction War",
-   "text_ja": "新しい週替わりの陣営戦「共鳴の刻」が始まりました。\n\n① 毎週、3つの陣営（ともす声・むかえる声・うずめる声）のどれかに入ります（毎週サーバーが決めます）。\n② 闘技場・巨神討伐・殲滅戦・今週の深層・毎日の挑戦・コアバトル PvP を遊ぶと、自分の陣営に点が入ります（1人 週60点まで）。\n③ 週の終わりに、6点以上の人は陣営の順位でクリスタル（◇150／100／70）。はじめての週は陣営の紋、1位の週は光る外装。\n\n入口：格納庫の「挑戦」→ いちばん上。オンラインの時だけ参加できます。",
-   "text_en": "A new weekly Faction War, \"Resonance\", has begun.\n\n1. Each week the server puts you in one of 3 factions.\n2. Arena, Titan Hunt, Annihilation, Weekly Depths, Daily Challenge and PvP earn your faction points (60/week max).\n3. With 6+ pts: Crystals by rank (150/100/70), a crest, and glowing gear if your faction wins.\n\nHangar > Challenges > top. Online only.",
-   "text": "新しい週替わりの陣営戦「共鳴の刻」が始まりました。\n\n① 毎週、3つの陣営（ともす声・むかえる声・うずめる声）のどれかに入ります（毎週サーバーが決めます）。\n② 闘技場・巨神討伐・殲滅戦・今週の深層・毎日の挑戦・コアバトル PvP を遊ぶと、自分の陣営に点が入ります（1人 週60点まで）。\n③ 週の終わりに、6点以上の人は陣営の順位でクリスタル（◇150／100／70）。はじめての週は陣営の紋、1位の週は光る外装。\n\n入口：格納庫の「挑戦」→ いちばん上。オンラインの時だけ参加できます。",
+   "text_ja": "新しい週替わりの陣営戦「共鳴の刻」が始まりました。\n\n① 毎週、3つの陣営（ともす声・むかえる声・うずめる声）のどれかに入ります（毎週サーバーが決めます）。\n② 闘技場・巨神討伐・殲滅戦・今週の深層・毎日の挑戦・コアバトル PvP を遊ぶと、自分の陣営に点が入ります（1人 週60点まで）。\n③ 週の終わりに、6点以上の人は陣営の順位でクリスタル（◇150／100／70）。はじめての週は陣営の紋、1位の週は光る外装。\n\n入口：格納庫の「挑戦」→「今週」の欄の「共鳴の刻「三つの声」」。オンラインの時だけ参加できます。",
+   "text_en": "A new weekly Faction War, \"Resonance\", has begun.\n\n1. Each week the server puts you in one of 3 factions.\n2. Arena, Titan Hunt, Annihilation, Weekly Depths, Daily Challenge and PvP earn your faction points (60/week max).\n3. With 6+ pts: Crystals by rank (150/100/70), a crest, and glowing gear if your faction wins.\n\nHangar > Challenges > Weekly > \"Resonance: The Three Voices\". Online only.",
+   "text": "新しい週替わりの陣営戦「共鳴の刻」が始まりました。\n\n① 毎週、3つの陣営（ともす声・むかえる声・うずめる声）のどれかに入ります（毎週サーバーが決めます）。\n② 闘技場・巨神討伐・殲滅戦・今週の深層・毎日の挑戦・コアバトル PvP を遊ぶと、自分の陣営に点が入ります（1人 週60点まで）。\n③ 週の終わりに、6点以上の人は陣営の順位でクリスタル（◇150／100／70）。はじめての週は陣営の紋、1位の週は光る外装。\n\n入口：格納庫の「挑戦」→「今週」の欄の「共鳴の刻「三つの声」」。オンラインの時だけ参加できます。",
    "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_1412.jpg",
    "imgu_en": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_1412_en.jpg"
   }
