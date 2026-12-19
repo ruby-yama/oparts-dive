@@ -427,6 +427,32 @@
     "t": "How to continue the Uniform Step-up",
     "b": "A note for pulling the Uniform Step-up in a row.\n\nAfter a 10-pull, the \"1\" and \"5\" pull buttons on the result screen belong to the regular gacha. They do not advance your step.\n\nTo continue, tap Back at the top right, open the gacha again, and use the button marked \"STEP\" in the \"Uniform\" tab.\n\nSorry for the confusing screen. The next update will let you pull the next step right from the result screen."
    }
+  },
+  {
+   "id": "n_gem45",
+   "from": "2026-12-19",
+   "to": "2027-01-14",
+   "ver": "1.0.18",
+   "pop": "1",
+   "t": "大きいクリスタル 4,600／8,200",
+   "b": "ショップに、大きいクリスタルが2つ増えました。\n\n・クリスタル 4,600：¥5,800（はじめての購入だけ +1,000）\n・クリスタル 8,200：¥9,800（はじめての購入だけ +2,000）\n\n8,200 をはじめて買うと合計 10,200。12/28 からの年越しガチャ（巫女のカグラ）は80回で必ず出るので、その80回分（8,000）まで1回で届きます。\n\n※値段は App Store に表示される額が正しい額です。"
+  },
+  {
+   "id": "n_xmlast",
+   "from": "2026-12-25",
+   "to": "2026-12-27",
+   "pop": "1",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_sale1207.jpg",
+   "t": "クリスマスガチャは 12/27 まで",
+   "b": "サンタ・モモのクリスマスガチャは、12/27（日）で終わります。80回引くと必ずサンタ・モモが出ます。\n\n12/28 からは年越しガチャ（巫女のカグラ）が始まります。"
+  },
+  {
+   "id": "n_ny28",
+   "from": "2026-12-28",
+   "to": "2027-01-14",
+   "pop": "1",
+   "t": "年越しガチャ はじまりました",
+   "b": "1/14 まで、年越しガチャを開いています。\n\n・目玉は新しい仲間、巫女のカグラ（TIER 1）。80回引くと必ず出ます\n・晴れ着のミドリ、晴れ着のツタも出やすくなっています\n\n正月のイベント「初夢の福引き」と、外伝2「鐘の山」の続きも今日から。1/1 からは福袋（松・竹・梅）も出します。"
   }
  ],
  "gacha": {
