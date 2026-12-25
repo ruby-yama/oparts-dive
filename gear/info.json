@@ -468,6 +468,23 @@
     "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n120_snow_en.jpg",
     "b": "A limited event from Dec 23 to Jan 3 (clear Chapter 1 to join).\n\n- See how much damage you can deal to a giant snowman that never falls, in 8 turns (3 runs a day)\n- Daily rewards: your best damage of the day earns 20 Crystals at 3,000, 30 at 12,000, and 50 at 40,000 (resets at midnight, up to 100 a day)\n- Best-score tiers also give Crystals (once each during the event)\n- Global ranking: #1 gets 3,000 Crystals, top 3 get 2,000, top 10 get 1,200... everyone else 150 (sent after the event)\n- Bonus allies: Santa Momo and Uniform Kiiro deal x2 damage\n\nEntrance: Lobby > Modes"
    }
+  },
+  {
+   "id": "n_opf_bg",
+   "from": "2026-12-26",
+   "to": "2027-01-16",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_opf.jpg",
+   "url": "https://apps.apple.com/jp/app/id6836345112",
+   "btn": "App Store で見る",
+   "t": "OPARTS FRAME：背景を全部描き直し",
+   "b": "同じ開発の横スクロールアクション「OPARTS FRAME」（iPhone・基本無料）がアップデートしました。\n\n・基地と9つのステージの背景を、光まで描きこんだドット絵に描き直し\n・走って撃って、拾った部品で機体を組む\n・ボスを倒して、遺跡の奥へ\n\nこの機会にぜひ遊んでみてください。",
+   "en": {
+    "t": "OPARTS FRAME: all stages redrawn",
+    "b": "Our side-scrolling action game OPARTS FRAME (iPhone, free) just got an update.\n\n- The base and all 9 stages are redrawn as light-baked pixel art\n- Run, shoot, and build your mech from the parts you find\n- Beat the bosses and dive deeper into the ruins\n\nGive it a try!",
+    "btn": "View on the App Store",
+    "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_opf_en.jpg"
+   }
   }
  ],
  "gacha": {

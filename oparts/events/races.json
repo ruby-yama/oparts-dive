@@ -601,6 +601,22 @@
  ],
  "notice5": [
   {
+   "id": "opf_bg",
+   "from": "2026-12-26",
+   "to": "2027-01-16",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_opf.jpg",
+   "imgu_en": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_opf_en.jpg",
+   "url": "https://apps.apple.com/jp/app/id6836345112",
+   "title": "OPARTS FRAME：背景を全部描き直し",
+   "text": "同じ開発の横スクロールアクション「OPARTS FRAME」（iPhone・基本無料）がアップデートしました。\n\n・基地と9つのステージの背景を、光まで描きこんだドット絵に描き直し\n・走って撃って、拾った部品で機体を組む\n・ボスを倒して、遺跡の奥へ\n\nこの機会にぜひ遊んでみてください。",
+   "title_ja": "OPARTS FRAME：背景を全部描き直し",
+   "text_ja": "同じ開発の横スクロールアクション「OPARTS FRAME」（iPhone・基本無料）がアップデートしました。\n\n・基地と9つのステージの背景を、光まで描きこんだドット絵に描き直し\n・走って撃って、拾った部品で機体を組む\n・ボスを倒して、遺跡の奥へ\n\nこの機会にぜひ遊んでみてください。",
+   "btn_ja": "App Store で見る",
+   "title_en": "OPARTS FRAME: all stages redrawn",
+   "text_en": "Our side-scrolling action game OPARTS FRAME (iPhone, free) just got an update.\n\n- The base and all 9 stages are redrawn as light-baked pixel art\n- Run, shoot, and build your mech from the parts you find\n- Beat the bosses and dive deeper into the ruins\n\nGive it a try!",
+   "btn_en": "View on the App Store"
+  },
+  {
    "id": "voice1412",
    "from": "2026-12-18",
    "to": "2027-01-11",
