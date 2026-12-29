@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "id": "n_evfix123",
+   "from": "2026-12-29",
+   "to": "2027-01-17",
+   "pop": 1,
+   "t": "「初夢の福引き」の初回クリア報酬の不具合について",
+   "b": "「花火まつり」をクリアした方が、「初夢の福引き」を初めてクリアしてもイベント券（難しさごとに50枚・最大150枚）をもらえない不具合がありました。申し訳ありません。\n\n次の更新（1.0.23）で直します。もらえなかった券は、更新後にロビーを開くと自動で届きます。\nイベント終了後の更新では、クリスタルをお届けします。",
+   "en": {
+    "t": "About the first-clear rewards in the New Year event",
+    "b": "Players who had cleared the previous event did not receive the Event Tickets for the first clear in the current event (50 per difficulty, up to 150). We are very sorry.\n\nThis will be fixed in the next update (1.0.23). The missing tickets will arrive automatically when you open the lobby after updating, even if you have already cleared the stages.\nIf you update after the event has ended, you will receive Crystals instead."
+   }
+  },
+  {
    "id": "n_ship1",
    "from": "2026-11-26",
    "img": "ship",
