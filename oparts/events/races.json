@@ -468,6 +468,22 @@
    "text_ja": "12/31（木）まで、ストアのクリスタルがすべて2割引きです。\n\n・クリスタル 330：800円 → 640円\n・クリスタル 800：1,480円 → 1,180円\n・クリスタル 1,800：2,980円 → 2,380円\n・クリスタル 4,000：5,800円 → 4,600円\n\n1/14 までの「年末年始パック」もお見逃しなく。\n\n※値段は App Store に表示される額が正しい額です。",
    "title_en": "Holiday Sale: 20% off",
    "text_en": "Until Dec 31, all Crystal packs in the Store are 20% off.\n\nDon't miss the New Year Pack, on sale until Jan 14.\n\n*Prices outside Japan follow the App Store."
+  },
+  {
+   "id": "rico1231",
+   "from": "2026-12-31",
+   "to": "2027-01-21",
+   "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_rico.jpg",
+   "imgu_en": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_rico_en.jpg",
+   "url": "https://apps.apple.com/jp/app/id6852645324",
+   "title": "新作「奪装機リコシェ」配信開始",
+   "text": "新作「奪装機リコシェ」配信中（iPhone・基本無料）\n\n・ブロック崩しのように弾を跳ね返して、機械の群れを崩す\n・勝つたびに、倒した敵の頭・胴・脚から1つを奪って自分の機体に\n・指1本、1回5分のドット絵ローグライト\n・ストライカーやルナフレアも敵で登場",
+   "title_ja": "新作「奪装機リコシェ」配信開始",
+   "text_ja": "新作「奪装機リコシェ」配信中（iPhone・基本無料）\n\n・ブロック崩しのように弾を跳ね返して、機械の群れを崩す\n・勝つたびに、倒した敵の頭・胴・脚から1つを奪って自分の機体に\n・指1本、1回5分のドット絵ローグライト\n・ストライカーやルナフレアも敵で登場",
+   "title_en": "New game: RICOCHET is out now",
+   "text_en": "Our new game \"RICOCHET\" is out now (iPhone, free; Japanese only).\n\n- Bounce your shots like a brick breaker and tear through the machine swarm\n- Win, and take a head, body or legs from the enemy for your own mech\n- One finger, five minutes a run, all in pixel art\n- Mechs you know from OPARTS DIVE, like Striker and Lunaflare, show up as enemies. Beat them to take their parts",
+   "btn_ja": "App Store で見る",
+   "btn_en": "View on the App Store"
   }
  ],
  "notice4": [

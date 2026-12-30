@@ -511,6 +511,23 @@
     "imgu": "https://ruby-yama.github.io/oparts-dive/gear/img/n_sale27_en.jpg",
     "b": "Until Dec 31, all Crystal packs in the Shop are 20% off.\n\nThe New Year gacha starts Dec 28, and Lucky Bags arrive Jan 1.\n\n*Prices outside Japan follow the App Store."
    }
+  },
+  {
+   "id": "n_rico",
+   "from": "2026-12-31",
+   "to": "2027-01-21",
+   "pop": 1,
+   "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_rico.jpg",
+   "url": "https://apps.apple.com/jp/app/id6852645324",
+   "btn": "App Store で見る",
+   "t": "新作「奪装機リコシェ」配信開始",
+   "b": "同じ開発の新作「奪装機リコシェ」（iPhone・基本無料）を配信しました。\n\n・ブロック崩しのように弾を跳ね返して、機械の群れを崩す\n・勝つたびに、倒した敵の頭・胴・脚から1つを奪って自分の機体に\n・指1本、1回5分のドット絵ローグライト\n・ルナフレアやバスティオンなど、OPARTS DIVE の機体も登場\n\nぜひ遊んでみてください。",
+   "en": {
+    "t": "New game: RICOCHET is out now",
+    "b": "Our new game RICOCHET (iPhone, free; Japanese only) is out now.\n\n- Bounce your shots like a brick breaker and tear through the machine swarm\n- Win, and take a head, body or legs from the enemy for your own mech\n- One finger, five minutes a run, all in pixel art\n- Mechs from OPARTS DIVE, like Lunaflare and Bastion, appear too\n\nGive it a try!",
+    "btn": "View on the App Store",
+    "imgu": "https://ruby-yama.github.io/oparts-dive/oparts/img/notice_rico_en.jpg"
+   }
   }
  ],
  "gacha": {
